@@ -32,8 +32,8 @@ Alguns endpoints requerem autenticação via **Bearer Token**. O token é gerado
 ```json
 POST /Usuario
 {
-  "nome": "fodaum",
-  "email": "fodaum@outlook.com",
+  "nome": "teste",
+  "email": "teste@outlook.com",
   "senha": "123"
 }
 ```
@@ -41,8 +41,8 @@ POST /Usuario
 ```json
 POST /Usuario/Login
 {
-  "email": "Bora_Bill@outlook.com",
-  "password": "bill"
+  "email": "Bill@outlook.com",
+  "password": "bill123"
 }
 ```
 ### Criação de Ideia (Autenticação necessária)
