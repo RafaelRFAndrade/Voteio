@@ -7,7 +7,7 @@ services:
       - "5000:5000"
     environment:
       - ASPNETCORE_ENVIRONMENT=Development
-      - ConnectionStrings__DefaultConnection=Server=148.113.172.140;Port=3306;Database=Voteio;User=root;Password=guerreirosdacatolica;
+      - ConnectionStrings__DefaultConnection=Server=StringDeConexãoDoDB;
     depends_on:
       - mysql
 
